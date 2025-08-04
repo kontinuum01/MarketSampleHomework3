@@ -1,1 +1,1 @@
-# MarketSampleWorkshop3
+# Реализация зависимостей через Dependencies Injection
