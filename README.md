@@ -1,1 +1,1 @@
-# Реализация зависимостей через Dependencies Injection
+# Реализация зависимостей объектов приложения через Dependencies Injection
